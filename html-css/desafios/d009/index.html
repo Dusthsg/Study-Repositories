@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Page</title>
+</head>
+<body>
+    <header>
+        <h1>Repositório de Videos</h1>
+    </header>
+    <main class="grid">
+        <a href="first.html"><img src="imgs/thumb-404-640x480.jpg" alt="" class="thumb"></a>
+        <a href="second.html"><img src="imgs/thumb-ani-640x480.jpg" alt="" class="thumb"></a>
+        <a href="thirdy.html"><img src="imgs/thumb-desenho-640x480.jpg" alt="" class="thumb"></a>
+        <a href="fourty.html"><img src="imgs/thumb-forgotten-640x480.jpg" alt="" class="thumb"></a>
+    </main>
+    <style>
+        .thumb {
+            width: 300px;
+            height: auto;
+        }
+    
+        .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 300px); /* Cria 2 colunas, cada uma com 300px (o tamanho das suas imagens) */
+        gap: 20px;                               /* Deixa um espaço de 20px entre as imagens */
+        justify-content: center;                 /* Centraliza o grid inteiro na tela */
+       }
+
+       header { 
+        display: flex;
+        justify-content: center;
+       }
+    </style>
+</body>
+</html>

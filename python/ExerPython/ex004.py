@@ -1,0 +1,8 @@
+all = input('digite algo: ')
+print(f' só tem espaços? {all.isspace()}')
+print(f' é alabético? {all.isalpha()}')
+print(f' é númerico? {all.isnumeric()}')
+print(f' é um alpha número? {all.isalnum()}')
+print(f' está captalizada? {all.istitle()}')
+print(f' tem letras maiúsculas? {all.isupper()}')
+print(f' tem letras minúsculas? {all.islower()}')

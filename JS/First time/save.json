@@ -1,0 +1,9 @@
+{
+  "name": "Dust",
+  "lvl": 0,
+  "health": 100,
+  "stam": 100,
+  "maxExp": 0,
+  "exp": 0,
+  "mana": 100
+}

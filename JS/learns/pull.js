@@ -1,0 +1,1 @@
+const player = require('../X').Player;
